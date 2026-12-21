@@ -261,7 +261,7 @@ ORGS = [
     ("Weikang Wan", "weikangwan.jpg", "https://wkwan7.github.io/", "UC San Diego"),
     ("Weiyu Liu", "weiyuliu.jpg", "https://weiyuliu.com/", "National University of Singapore"),
     ("Xiu-Shen Wei", "xiushenwei.jpg", "http://www.weixiushen.com/", "Southeast University"),
-    ("Yuxiang Gao", None, None, "COCO Matrix"),
+    ("Yuxiang Gao", "yuxianggao.jpg", "https://yuxianggao.com/", "COCO Matrix"),
     ("He-Yang Xu", "heyangxu.jpg", None, "Southeast University"),
     ("Henrik I. Christensen", "henrikchristensen.jpg", "http://www.hichristensen.com/", "UC San Diego"),
 ]
