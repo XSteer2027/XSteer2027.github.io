@@ -537,3 +537,21 @@ body {
 
 /* --- XSteer: three resource cards on one row --- */
 .res-cards.res-3 .res-card { flex: 1 1 200px; }
+
+/* --- XSteer cover: sharp illustration, light overlay only at the top for the title --- */
+.intro-header::before {
+    background:
+        linear-gradient(to bottom, rgba(8, 22, 66, 0.55) 0%, rgba(8, 22, 66, 0.18) 45%, rgba(0, 0, 0, 0) 65%),
+        url(../photo/cover.jpg) no-repeat center bottom;
+    background-size: cover;
+    filter: none;
+}
+.intro-header .h1_home,
+.intro-header .h3_home,
+.intro-header .h3_home a { text-shadow: 0 2px 14px rgba(5, 15, 50, 0.55), 0 1px 3px rgba(0, 0, 0, 0.35) !important; }
+/* keep the hero text in the sky band, clear of the hand / robot / temple */
+.intro-header .abcen1 h1.h1_home { margin-top: 3vh !important; font-size: 4.6vh; line-height: 1.35; }
+.intro-header .h3_home { font-size: 2.2vh; margin-top: 0; }
+.intro-header .h3_home span { margin-bottom: 4px !important; }
+.intro-header .abcen1 { top: 4%; }
+.intro-header .abcen1 h1.h1_home { margin-top: 0 !important; }

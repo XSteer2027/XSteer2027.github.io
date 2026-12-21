@@ -44,13 +44,13 @@ HERO = f"""
     <!-- FullScreen Hero -->
     <div class="intro-header">
         <div class="col-xs-12 text-center abcen1">
-            <h1 class="h1_home wow fadeIn" data-wow-delay="0.4s" style="text-shadow: 0px 8px 4px black, 0 0 25px black;font-weight: 400; max-width: 86%; margin: 0 auto; margin-top: 12vh;">
+            <h1 class="h1_home wow fadeIn" data-wow-delay="0.4s" style="font-weight: 400; max-width: 86%; margin: 0 auto; margin-top: 12vh;">
                 <span style="font-size: 0.4em; display: block; margin-bottom: 10px;">RSS 2027 Workshop</span>
-                <span style="font-size: 0.7em;">{TITLE}</span>
+                <span style="font-size: 0.7em;">Beyond Memorized Habits: Diagnosing Steerability<br>in Robot Manipulation</span>
             </h1>
             <br>
-            <h3 class="h3_home wow fadeIn" data-wow-delay="0.6s" style="text-shadow: 0px 8px 4px black, 0 0 25px black;font-weight: 600">
-                <a style="color:white;text-shadow: 0px 8px 4px black, 0 0 25px black" href="#about">
+            <h3 class="h3_home wow fadeIn" data-wow-delay="0.6s" style="font-weight: 600">
+                <a style="color:white" href="#about">
                     <span style="display:inline-block; margin-bottom:16px;">Time:&nbsp;<b>TBD</b></span><br>
                     Room:&nbsp;<b>TBD</b>
                 </a>
@@ -140,23 +140,11 @@ about = f"""            <h3 class="section-heading">About the Workshop</h3>
 
             <p>The workshop aims to draw a broad community in robot manipulation, from researchers who guide robots through language, human demonstrations, or the robot&rsquo;s own experience, to those who build end-to-end policies, hierarchical systems, and frontier agents acting through different harnesses. To bring them together, we will host the <a href="competition.html"><b>XSteer Competition</b></a> on <a href="{BENCH}" target="_blank"><b>XSteer</b></a>, a benchmark that evaluates how well these systems follow guidance across single-arm, bimanual, mobile, humanoid, and dexterous-hand embodiments. Following how people teach, by telling, showing, and letting the learner try, XSteer evaluates whether a system can be steered and which forms of guidance it favors.</p>
 
-            <p>Rather than a sequence of talks, the half-day workshop uses competition results, submitted methods, and representative cases where a policy follows or ignores its guidance as shared evidence for discussion. It combines invited talks, a competition forum, contributed spotlights and posters, a <b>live steering session</b> in which attendees steer a policy themselves, and a closing panel on how steerable robots should be evaluated and built.</p>
-
-            <h3 class="section-heading">Core Questions</h3>
-            <ul>
-                <li>Does task success show that a policy actually follows its guidance, or only that it fell back on a memorized habit?</li>
-                <li>Which form of guidance, telling, showing, or trying, suits which task and capability?</li>
-                <li>How should policies, hierarchical systems, and agents be trained to follow guidance?</li>
-                <li>How should steerability be evaluated beyond task success?</li>
-            </ul>"""
+            <p>Rather than a sequence of talks, the half-day workshop uses competition results, submitted methods, and representative cases where a policy follows or ignores its guidance as shared evidence for discussion. It combines invited talks, a competition forum, contributed spotlights and posters, a <b>live steering session</b> in which attendees steer a policy themselves, and a closing panel on how steerable robots should be evaluated and built.</p>"""
 page("index.html", "About", about, hero=True)
 
 # ---------------------------------------------------------------- Competition
-comp = f"""            <div class="page-head-block">
-                <h2 class="page-head">XSteer Competition</h2>
-            </div>
-
-            <h3 class="section-heading">Overview</h3>
+comp = f"""            <h3 class="section-heading">Overview</h3>
             <p>The XSteer Competition is the central component of our workshop at RSS 2027. It asks a simple question that task success alone cannot answer: <b>does a robot policy follow the guidance it receives?</b></p>
             <p>The competition is built on <a href="{BENCH}" target="_blank"><b>XSteer</b></a>, a benchmark for robot policy steerability. XSteer steers a policy the way people teach one another, and turns each way into a track. Every task is designed around the capabilities that steering requires and breaks the policy&rsquo;s training habit, so a success must come from the guidance rather than the training prior alone.</p>
 
@@ -194,9 +182,6 @@ comp = f"""            <div class="page-head-block">
 
             <h3 class="section-heading">Evaluation</h3>
             <p>Beyond overall success, the competition reports how each submission responds to each form of guidance and on which capabilities it succeeds or fails, so that teams and attendees can ask not only which method scores best, but why policies differ in what guidance they favor. Detailed rules, submission format, and evaluation protocol will be announced on this page.</p>
-
-            <h3 class="section-heading">Finalists and Workshop Participation</h3>
-            <p>The top teams will be invited to present their approaches at the workshop&rsquo;s Competition Forum, followed by a moderated comparison of how their policies respond to each form of guidance. Finalists will also join the closing panel with the invited speakers.</p>
 
             <h3 class="section-heading">Important Dates</h3>
             <ul>
