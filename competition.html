@@ -1,0 +1,126 @@
+<!-- FlatFy Theme - Andrea Galanti /-->
+<!doctype html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Competition — XSteer @ RSS 2027">
+    <title>Competition — XSteer @ RSS 2027</title>
+    <link rel="icon" href="photo/logo.svg">
+
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+    <link href="font-awesome/css/font-awesome.min.css" rel="stylesheet">
+    <link href='https://fonts.googleapis.com/css?family=Lato:100,300,400,700,900' rel='stylesheet' type='text/css'>
+    <link href='https://fonts.googleapis.com/css?family=Arvo:400,700' rel='stylesheet' type='text/css'>
+    <link href="css/general.css" rel="stylesheet">
+    <link href="css/custom.css" rel="stylesheet">
+    <link href="css/style.css" rel="stylesheet">
+    <link href="css/animate.css" rel="stylesheet">
+    <link href="css/site.css" rel="stylesheet">
+    <script src="js/modernizr-2.8.3.min.js"></script>
+</head>
+
+<body id="home">
+
+    <!-- NavBar-->
+    <nav class="navbar-default" role="navigation">
+        <div class="container" style="width: 1600px;">
+            <div class="navbar-header" style="display: flex; align-items: center;">
+                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-ex1-collapse">
+                    <span class="sr-only">Toggle navigation</span>
+                    <span class="icon-bar"></span><span class="icon-bar"></span><span class="icon-bar"></span>
+                </button>
+                <a class="navbar-brand" style="font-size:20px; display: flex; align-items: center; margin-right: 25px;" href="index.html">
+                    <img src="photo/logo.svg" style="height: 38px; margin-right: 10px;" alt="XSteer Logo">
+                    XSteer@RSS 2027
+                </a>
+                <div class="collapse navbar-collapse navbar-ex1-collapse" style="display: flex !important;">
+                    <ul class="nav navbar-nav" style="display: flex; flex-direction: row;">
+                        <li class="menuItem" style="padding: 0 10px;"><a href="index.html">About</a></li>
+                        <li class="menuItem active" style="padding: 0 10px;"><a href="competition.html">Competition</a></li>
+                        <li class="menuItem" style="padding: 0 10px;"><a href="program.html">Program</a></li>
+                        <li class="menuItem" style="padding: 0 10px;"><a href="cfp.html">Call for Papers</a></li>
+                        <li class="menuItem" style="padding: 0 10px;"><a href="speakers.html">Invited Speakers</a></li>
+                        <li class="menuItem" style="padding: 0 10px;"><a href="organizers.html">Organizers</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Content -->
+    <div class="page-section">
+        <div class="wrap wow fadeInUp">
+            <div class="page-head-block">
+                <h2 class="page-head">XSteer Competition</h2>
+            </div>
+
+            <h3 class="section-heading">Overview</h3>
+            <p>The XSteer Competition is the central component of our workshop at RSS 2027. It asks a simple question that task success alone cannot answer: <b>does a robot policy follow the guidance it receives?</b></p>
+            <p>The competition is built on <a href="https://xsteerbench.github.io/" target="_blank"><b>XSteer</b></a>, a benchmark for robot policy steerability. XSteer steers a policy the way people teach one another, and turns each way into a track. Every task is designed around the capabilities that steering requires and breaks the policy&rsquo;s training habit, so a success must come from the guidance rather than the training prior alone.</p>
+
+            <div class="track-grid">
+                <div class="track-card">
+                    <h4>Instruct &middot; by telling</h4>
+                    <p>Step-by-step language instructions and visual primitives, such as boxes, points, and traces, drawn on the image.</p>
+                </div>
+                <div class="track-card">
+                    <h4>Imitate &middot; by showing</h4>
+                    <p>A human-hand demonstration video, recorded in a different layout from the one the robot faces.</p>
+                </div>
+                <div class="track-card">
+                    <h4>Iterate &middot; by trying</h4>
+                    <p>The memory of the policy&rsquo;s own failed attempts, fed back so it can correct itself on the next try.</p>
+                </div>
+            </div>
+
+            <p>Tasks span single-arm, bimanual, mobile, humanoid, and dexterous-hand embodiments. End-to-end policies, hierarchical systems, and frontier agents are all evaluated under one protocol, so teams may compete with any kind of system.</p>
+
+            <div class="res-cards res-3">
+                <a class="res-card" href="https://xsteerbench.github.io/" target="_blank" rel="noopener">
+                    <span class="res-card-label">Benchmark</span>
+                    <span class="res-card-value"><i class="fa fa-globe"></i>&nbsp;xsteerbench.github.io</span>
+                </a>
+                <a class="res-card" href="https://github.com/CoCoMatrix/XSteer" target="_blank" rel="noopener">
+                    <span class="res-card-label">Code</span>
+                    <span class="res-card-value"><i class="fa fa-github"></i>&nbsp;CoCoMatrix/XSteer</span>
+                </a>
+                <a class="res-card" href="https://huggingface.co/datasets/COCOMatrix/XSteer" target="_blank" rel="noopener">
+                    <span class="res-card-label">Data</span>
+                    <span class="res-card-value"><span class="res-hf">🤗</span>&nbsp;COCOMatrix/XSteer</span>
+                </a>
+            </div>
+
+            <h3 class="section-heading">Evaluation</h3>
+            <p>Beyond overall success, the competition reports how each submission responds to each form of guidance and on which capabilities it succeeds or fails, so that teams and attendees can ask not only which method scores best, but why policies differ in what guidance they favor. Detailed rules, submission format, and evaluation protocol will be announced on this page.</p>
+
+            <h3 class="section-heading">Finalists and Workshop Participation</h3>
+            <p>The top teams will be invited to present their approaches at the workshop&rsquo;s Competition Forum, followed by a moderated comparison of how their policies respond to each form of guidance. Finalists will also join the closing panel with the invited speakers.</p>
+
+            <h3 class="section-heading">Important Dates</h3>
+            <ul>
+                <li><b>Registration opens:</b> TBD</li>
+                <li><b>Submission deadline:</b> TBD</li>
+                <li><b>Final results:</b> TBD</li>
+                <li><b>Workshop day @ RSS 2027:</b> TBD</li>
+            </ul>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="footer-title">XSteer @ RSS 2027</div>
+        <div class="footer-sub">Beyond Memorized Habits: Diagnosing Steerability in Robot Manipulation</div>
+        <div class="footer-meta">RSS 2027 Workshop &middot; Date TBD &middot; &copy; 2027</div>
+    </footer>
+
+    <script src="js/jquery-1.10.2.js"></script>
+    <script src="js/bootstrap.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/stickUp.min.js"></script>
+    <script type="text/javascript">
+        jQuery(function($) { $(document).ready(function() { $('.navbar-default').stickUp(); }); });
+    </script>
+    <script src="js/wow.min.js"></script>
+    <script>new WOW().init();</script>
+</body>
+</html>
